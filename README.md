@@ -1,11 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Fedor (fyegn) — CS @ ITMO University, Go, Systems & Linux" src="./assets/header-dark.svg" width="100%" />
-</picture>
+### Fedor
 
-Computer Science student at **ITMO University** (Computer Technologies, 2nd year).
-Mostly writing **Go** — backend, concurrency, and how the runtime and memory work underneath — alongside **Linux** debugging from ACPI/kernel fixes up to custom **Omarchy / Hyprland** setups.
+2nd-year CS student at **ITMO University** (Computer Technologies), Saint Petersburg.
+
+Interested in **Go** (backend, concurrency, runtime internals) and low-level **Linux** (ACPI, kernel debugging, Hyprland / Omarchy).
 
 [![Telegram](https://img.shields.io/badge/Telegram-@fyegn-161b22?style=flat-square&labelColor=21262d&logo=telegram&logoColor=e6edf3)](https://t.me/fyegn)
 
