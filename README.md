@@ -31,21 +31,3 @@ Mostly writing **Go** — backend, concurrency, and how the runtime and memory w
 ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=e6edf3)
 ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=e6edf3)
 ![Neovim](https://img.shields.io/badge/Neovim-161b22?style=flat-square&logo=neovim&logoColor=e6edf3)
-
----
-
-### Selected Work
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[`omarchy-setup`](https://github.com/fyegn/omarchy-setup)** | Ferrari-themed desktop on Omarchy (Arch + Hyprland): three-island bar, liquid-drop panels, F1 telemetry & MPRIS widgets | `QML` `Hyprland` `Shell` |
-| **[`asus-tuf-fx707vv-suspend-fix`](https://github.com/fyegn/asus-tuf-fx707vv-suspend-fix)** | Linux `s2idle` wake & backlight resume fix for ASUS TUF F17 via custom ACPI SSDT (`_PRW`) and systemd hooks | `ACPI` `Linux` `Shell` |
-| **[`agy-remote-bot`](https://github.com/fyegn/agy-remote-bot)** | Telegram bot to remotely control local Antigravity CLI sessions over ACP with live streaming and tool approvals | `Python` `ACP` `systemd` |
-
----
-
-### Currently
-
-- Digging into **Go** concurrency primitives, allocation-free data structures, SIMD & assembly
-- Debugging Linux `s2idle` wake and backlight resume behavior (`ACPI`, `platform/x86`)
-- Refining my **Omarchy + Quickshell** desktop environment
