@@ -7,6 +7,8 @@
 Computer Science student at **ITMO University** (Computer Technologies, 2nd year).
 Mostly writing **Go** — backend, concurrency, and how the runtime and memory work underneath — alongside **Linux** debugging from ACPI/kernel fixes up to custom **Omarchy / Hyprland** setups.
 
+[![Telegram](https://img.shields.io/badge/Telegram-@fyegn-161b22?style=flat-square&labelColor=21262d&logo=telegram&logoColor=e6edf3)](https://t.me/fyegn)
+
 ---
 
 ### Stack
