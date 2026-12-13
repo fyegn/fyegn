@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 168" width="840" height="168" role="img" aria-label="Fedor (fyegn) — CS at ITMO University, Go, Systems and Linux">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="838" height="166" rx="10"/>
+    </clipPath>
+    <pattern id="micro-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="grid-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d1117" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#0d1117" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent-glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c8102e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#c8102e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base card -->
+    <rect x="0" y="0" width="840" height="168" fill="#0d1117"/>
+    <!-- Subtle technical grid on the right -->
+    <rect x="0" y="0" width="840" height="168" fill="url(#micro-grid)"/>
+    <rect x="0" y="0" width="840" height="168" fill="url(#grid-fade)"/>
+    <!-- Subtle crimson edge wash -->
+    <rect x="4" y="0" width="44" height="168" fill="url(#accent-glow)"/>
+    <!-- Left Rosso Corsa rail -->
+    <rect x="0" y="0" width="4" height="168" fill="#c8102e"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="1" y="1" width="838" height="166" rx="10" fill="none" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Left column -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Eyebrow -->
+    <rect x="34" y="30" width="6" height="6" rx="1" fill="#c8102e"/>
+    <text x="48" y="37" fill="#8b949e" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">SAINT PETERSBURG // ITMO CT</text>
+
+    <!-- Name + handle -->
+    <text x="34" y="84" fill="#e6edf3" font-size="36" font-weight="600" letter-spacing="-0.8">Fedor<tspan dx="12" fill="#484f58" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="17" font-weight="400" letter-spacing="0">/ fyegn</tspan></text>
+
+    <!-- Subtitle -->
+    <text x="34" y="112" fill="#8b949e" font-size="14" font-weight="400">CS Student · Go, Systems &amp; Linux</text>
+
+    <!-- Subtle footer line -->
+    <text x="34" y="140" fill="#6e7681" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11">go internals  ·  linux &amp; acpi  ·  omarchy / hyprland</text>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="514" y1="26" x2="514" y2="142" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Right column: telemetry specs -->
+  <g font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11.5">
+    <text x="542" y="47" fill="#6e7681" letter-spacing="1.2">FOCUS</text>
+    <text x="610" y="47" fill="#c9d1d9">Go · Backend &amp; Runtime</text>
+
+    <text x="542" y="74" fill="#6e7681" letter-spacing="1.2">LINUX</text>
+    <text x="610" y="74" fill="#c9d1d9">C/C++ · ASM · ACPI</text>
+
+    <text x="542" y="101" fill="#6e7681" letter-spacing="1.2">SETUP</text>
+    <text x="610" y="101" fill="#c9d1d9">Omarchy · Hyprland · QML</text>
+
+    <!-- Telemetry hairline bar -->
+    <rect x="542" y="124" width="264" height="2" rx="1" fill="#21262d"/>
+    <rect x="542" y="124" width="76" height="2" rx="1" fill="#c8102e"/>
+
+    <text x="542" y="141" fill="#484f58" font-size="10" letter-spacing="1">GITHUB / FYEGN</text>
+    <text x="806" y="141" fill="#484f58" font-size="10" text-anchor="end" letter-spacing="1">X86_64 · LINUX</text>
+  </g>
+</svg>
